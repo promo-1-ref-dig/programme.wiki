@@ -2,7 +2,7 @@ Welcome to the programme wiki!
 
 # Rendus
 ___
-> * N'oubliez pas pour chaque rendu de bien mettre gpailha@simplon.co & stephane@neovis.fr (Stéphane aura bientôt son @mail Simplon)
+> * N'oubliez pas pour chaque rendu de nous les envoyer par mail : gpailha@simplon.co & stephane@neovis.fr (Stéphane aura bientôt son @mail Simplon)
 > * Un exo = un repo !
 > * Dans votre mail, indiquez bien l'adresse de CHAQUE repository ! 
 > * Si vous le pouvez, envoyez directement un lien vers votre travail en ligne via github pages ou autre.
