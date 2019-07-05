@@ -1,1 +1,3 @@
-# à revoir avec Stephane
+## Matin
+* Stand up
+* Veille techno
