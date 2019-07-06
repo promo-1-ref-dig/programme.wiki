@@ -2,7 +2,7 @@
 ### Prenez le temps de bien tout lire et de vous imprégner, les bases sont plus qu'importantes pour ne pas se perdre par la suite! 😏 
 
 ## Matin
-* Stand upç
+* Stand up
 * Veille techno
 
 #### HTML
@@ -10,10 +10,11 @@
 * [Introduction à l'HTML](https://techterms.com/definition/html)
 * [Structure HTML](https://fr.wikipedia.org/wiki/Hypertext_Markup_Language#Structure_des_documents_HTML)
 ### Exercices 👍 
+#### Vous pouvez vous mettre en binôme si vous pensez que cela peut être nécessaire pour certain.es d'entre vous
 * [Tutos](https://www.w3.org/Style/Examples/011/firstcss.fr.html)
 * [Un dernier pour la route 😄](https://tutorialehtml.com/fr/html-tutoriel-html-complet/)
 
-
+## Après midi
 
 #### CSS /Flexbox /flexgrid
 * [Les bases du CSS](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web/Les_bases_CSS)
