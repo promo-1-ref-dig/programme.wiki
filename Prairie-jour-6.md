@@ -12,9 +12,9 @@
 
 
 #### CSS
-[Les bases du CSS](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web/Les_bases_CSS)
-[Composer le HTML avec le CSS](https://developer.mozilla.org/fr/docs/Apprendre/CSS)
+* [Les bases du CSS](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web/Les_bases_CSS)
+* [Composer le HTML avec le CSS](https://developer.mozilla.org/fr/docs/Apprendre/CSS)
 
 
 
-[Tutoriel HTML & CSS à lire et à faire 💯!!](https://www.pierre-giraud.com/html-css/cours-complet/cours-html-css-presentation.php)
+* [Tutoriel HTML & CSS à lire et à faire 💯!!](https://www.pierre-giraud.com/html-css/cours-complet/cours-html-css-presentation.php)
