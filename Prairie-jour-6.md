@@ -11,7 +11,7 @@
 * [Structure HTML](https://fr.wikipedia.org/wiki/Hypertext_Markup_Language#Structure_des_documents_HTML)
 ### Exercices 👍 
 * [Tutos](https://www.w3.org/Style/Examples/011/firstcss.fr.html)
-* [Tutos](https://tutorialehtml.com/fr/html-tutoriel-html-complet/)
+* [Un dernier pour la route 😄](https://tutorialehtml.com/fr/html-tutoriel-html-complet/)
 
 
 
