@@ -18,7 +18,7 @@
 
 ### Exercices 👍 
 
-Cet exercice est fait pour vous !!!
-[Le jeu pour mieux assimilé les termes et les pratique ! ](http://flexboxfroggy.com/#fr)
+#### Cet exercice est fait pour vous !!!
+* [Le jeu pour mieux assimilé les termes et les pratique ! ](http://flexboxfroggy.com/#fr)
 * https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 * [Flexgrid](https://developer.mozilla.org/fr/docs/Web/CSS/CSS_Grid_Layout/Mod%C3%A8le_de_grille_et_autres_mod%C3%A8les_de_disposition)
