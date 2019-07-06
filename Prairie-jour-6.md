@@ -1,7 +1,8 @@
 # HTML & CSS
+### Prenez le temps de bien tout lire et de vous imprégner, les bases sont plus qu'importantes pour ne pas se perdre par la suite! 😏 
 
 ## Matin
-* Stand up
+* Stand upç
 * Veille techno
 
 #### HTML
