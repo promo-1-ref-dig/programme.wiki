@@ -19,7 +19,6 @@
 
 ### Exercices 👍 
 
-#### Cet exercice est fait pour vous !!!
-
 * [Tutoriel HTML & CSS à lire et à faire 💯!!](https://www.pierre-giraud.com/html-css/cours-complet/cours-html-css-presentation.php)
+#### Cet exercice est fait pour vous !!!
 * [Le jeu pour mieux assimiler les termes et les pratiques ! ](http://flexboxfroggy.com/#fr)
