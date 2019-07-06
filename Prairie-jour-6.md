@@ -1,5 +1,4 @@
 # HTML & CSS
-[A lire et à faire absolument](https://www.pierre-giraud.com/html-css/cours-complet/cours-html-css-presentation.php)
 
 ## Matin
 * Stand up
@@ -13,3 +12,6 @@
 
 
 #### CSS
+
+
+[Tutoriel HTML & CSS à lire et à faire 💯!!](https://www.pierre-giraud.com/html-css/cours-complet/cours-html-css-presentation.php)
