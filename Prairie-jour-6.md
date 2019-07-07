@@ -27,3 +27,9 @@
 * [Tutoriel HTML & CSS à lire et à faire 💯!!](https://www.pierre-giraud.com/html-css/cours-complet/cours-html-css-presentation.php)
 #### Cet exercice est fait pour vous !!!
 * [Le jeu pour mieux assimiler les termes et les pratiques ! ](http://flexboxfroggy.com/#fr)
+
+## Et enfin de quoi bosser tout au long de cette dernière semaine de prairie : Retour sur la page programme où vous trouverez toutes les ressources nécessaires pour mener à bien ces exercices. Ils sont à rendre pour dimanche avant minuit via votre lien Github ! 👊 
+
+
+
+
