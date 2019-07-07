@@ -1,3 +1,5 @@
+#### Pour rappel : cette journée est également consacrée aux entretiens individuels
+
 # HTML & CSS
 ### Prenez le temps de bien tout lire et de vous imprégner, les bases sont plus qu'importantes pour ne pas se perdre par la suite! 😏 
 
