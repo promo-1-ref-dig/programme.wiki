@@ -1,7 +1,7 @@
 #### Pour rappel : cette journée est également consacrée aux entretiens individuels
 
 # HTML & CSS
-### Prenez le temps de bien tout lire et de vous imprégner, les bases sont plus qu'importantes pour ne pas se perdre par la suite! 😏 
+### Prenez le temps de bien tout lire et de comprendre, les bases sont plus qu'importantes pour ne pas se perdre par la suite! 😏 
 
 ## Matin
 * Stand up
@@ -30,9 +30,9 @@
 #### Cet exercice est fait pour vous !!!
 * [Le jeu pour mieux assimiler les termes et les pratiques ! ](http://flexboxfroggy.com/#fr)
 
-#### Et enfin de quoi bosser tout au long de cette dernière semaine de prairie : Retour sur la page programme où vous trouverez toutes les ressources nécessaires pour mener à bien ces exercices. Pour l'exercice Donut Whole vous travaillerez en binôme
+#### Et enfin de quoi bosser tout au long de cette dernière semaine de prairie : Retour sur la page programme où vous trouverez toutes les ressources nécessaires pour mener à bien ces exercices. Pour l'exercice Donut Whole vous travaillerez en binôme en utilisant TRELLO
 
-### Ils sont à rendre pour dimanche avant minuit en envoyant votre lien Github à Stéphane et moi ! 👊 
+### Ils sont à rendre pour dimanche avant minuit en envoyant votre lien Github et celui du Trello à Stéphane et moi ! 👊 
 
 
 
