@@ -32,7 +32,7 @@
 
 #### Et enfin de quoi bosser tout au long de cette dernière semaine de prairie : Retour sur la page programme où vous trouverez toutes les ressources nécessaires pour mener à bien ces exercices. Pour l'exercice Donut Whole vous travaillerez en binôme en utilisant TRELLO.
 
-**** Lire le PDF avant de commencer
+****Lire le PDF avant de commencer****
 
 ### Ils sont à rendre pour dimanche avant minuit en envoyant votre lien Github et celui du Trello à Stéphane et moi ! 👊 
 
