@@ -25,7 +25,7 @@ Pour s'améliorer et apprendre, il n'y a pas de secret : il faut pratiquer.
 ### Grid
 * [Le guide du débutant](https://medium.freecodecamp.org/css-grid-the-beginners-guide-45998e6f6b8)
 * [La référence pour CSSGrid](https://cssgrid.cc/)
-* [Grid by example](https://gridbyexample.com/))
+* [Grid by example](https://gridbyexample.com/)
 
 ### Les frameworks CSS
 Vous connaissez Bootstrap, on parle déjà de Bulma et Tailwind sur cette page. Mais ce n'est pas tout!    
@@ -34,7 +34,7 @@ Jetez aussi un oeil à :
 * [Foundation](https://foundation.zurb.com/)
 
 ### Pug
-Parce que c'est intéressant ayussi de voir un système de templates : [Pug](https://pugjs.org/api/getting-started.html)
+Parce que c'est intéressant aussi de voir un système de templates : [Pug](https://pugjs.org/api/getting-started.html)
 
 ### Bonnes pratiques 
 * [Isobar](https://isobar-us.github.io/code-standards/)
