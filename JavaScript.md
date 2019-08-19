@@ -76,4 +76,4 @@ Comment interagir avec le DOM ?
 ### Refaire la calculatrice avec le DOM et JS
 * Tous les opérateurs fonctionnent. 
 
-# A rendre avant mardi soir minuit
+# A rendre avant vendredi soir minuit
