@@ -72,7 +72,8 @@ Comment interagir avec le DOM ?
 [Le DOM et JS](https://stph.scenari-community.org/doc/dom/co/domUL01dom.html)
 
 ## Exercice : 
-Refaire la calculatrice avec le DOM et JS
+
+### Refaire la calculatrice avec le DOM et JS
 * Tous les opérateurs fonctionnent. 
 
-# A rendre avant mardi soir minuit 😄 
+# A rendre avant mardi soir minuit
