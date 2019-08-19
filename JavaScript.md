@@ -59,7 +59,7 @@ Calculatrice
 vraie calculatrice
 
 
-## Pour vous préparez doucement à interagir entre le HTML et JS 
+## Interagir entre le Dom et JS 
 
 ### Notions à voir :
 
@@ -73,5 +73,6 @@ Comment interagir avec le DOM ?
 
 ## Exercice : 
 Refaire la calculatrice avec le DOM et JS
+* Tous les opérateurs fonctionnent. 
 
 # A rendre avant mardi soir minuit 😄 
