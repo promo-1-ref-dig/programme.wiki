@@ -60,6 +60,7 @@ vraie calculatrice
 
 
 ## Pour vous préparez doucement à interagir entre le HTML et JS 
+
 ### Notions à voir :
 
 Comment interagir avec le DOM ?
@@ -67,4 +68,10 @@ Comment interagir avec le DOM ?
 [Présentation DOM](https://www.pierre-giraud.com/javascript/cours-complet/javascript-presentation-dom-html.php)
 
 [Découvrez le DOM](https://openclassrooms.com/fr/courses/3306901-creez-des-pages-web-interactives-avec-javascript/3501871-decouvrez-le-dom)
+
 [Le DOM et JS](https://stph.scenari-community.org/doc/dom/co/domUL01dom.html)
+
+## Exercice : 
+Refaire la calculatrice avec le DOM et JS
+
+# A rendre avant mardi soir minuit 😄 
