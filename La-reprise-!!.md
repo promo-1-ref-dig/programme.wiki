@@ -1,28 +1,10 @@
 
 
 # Découverte de Js
- OpenClassRoom
-○ MDN : Les bases de Javascript
-○ Eloquent Javascript
-○ Codecademy
-○ Codecombat
-### Éditeurs en ligne
- [JsBin](https://www.xul.fr/ecmascript/bind.php)
- [Codepen](https://codepen.io/)
-[JsFiddle](https://jsfiddle.net/op9wumdz/)
- [Repl.it](https://repl.it/) 
-## Echauffement Js 1
 
-Comment tu t’appelles?
-Vérifier le nom :
-● Entre 1 et 10 caractères.
-● Non-vide.
-Répondre :
-● “Bonjour <nom>!”
-
-
-
-# JS
+## [OpenClassRoom](https://openclassrooms.com/fr/courses/2984401-apprenez-a-coder-avec-javascript)
+## [MDN : Les bases de Javascript](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web/Les_bases_JavaScript)    
+## [Eloquent Javascript](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web/Les_bases_JavaScript)
 ## Base de JS
 
 [Du début à ..](https://icp.ge.ch/po/calvin/espace-pedagogique/informatique/cours-de-b.-emery/cours-4inoc-2012-13/cours-6-bases-du-javascript)
@@ -40,6 +22,24 @@ Répondre :
 [Les boucles](https://jsbin.com/gequbu/1/edit?js,console)
 
 [Exemple JS et HTML](https://jsbin.com/jigaxe/1/edit?html,output)
+
+# Éditeurs en ligne
+## [JsBin](https://www.xul.fr/ecmascript/bind.php)
+## [Codepen](https://codepen.io/)
+## [JsFiddle](https://jsfiddle.net/op9wumdz/)
+## [Repl.it](https://repl.it/) 
+
+# Echauffement Js 1
+
+Comment tu t’appelles?
+Vérifier le nom :
+● Entre 1 et 10 caractères.
+● Non-vide.
+Répondre :
+● “Bonjour <nom>!”
+
+
+
 
 
 ## Notions à voir :
