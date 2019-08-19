@@ -1,17 +1,18 @@
 
 
-● Découverte de Js
-○ OpenClassRoom
+# Découverte de Js
+ OpenClassRoom
 ○ MDN : Les bases de Javascript
 ○ Eloquent Javascript
 ○ Codecademy
 ○ Codecombat
-● Éditeurs en ligne
-○ JsBin
-○ Codepen
-○ JsFiddle
-○ Repl.it
+### Éditeurs en ligne
+ [JsBin](https://www.xul.fr/ecmascript/bind.php)
+ [Codepen](https://codepen.io/)
+[JsFiddle](https://jsfiddle.net/op9wumdz/)
+ [Repl.it](https://repl.it/) 
 ## Echauffement Js 1
+
 Comment tu t’appelles?
 Vérifier le nom :
 ● Entre 1 et 10 caractères.
