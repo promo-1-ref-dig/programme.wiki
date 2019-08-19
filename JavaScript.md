@@ -59,8 +59,8 @@ Calculatrice
 vraie calculatrice
 
 
-# Pour vous préparez doucement à interagir entre le HTML et JS 
-## Notions à voir :
+## Pour vous préparez doucement à interagir entre le HTML et JS 
+### Notions à voir :
 
 Comment interagir avec le DOM ?
 [Présentation DOM](https://www.pierre-giraud.com/javascript/cours-complet/javascript-presentation-dom-html.php)
