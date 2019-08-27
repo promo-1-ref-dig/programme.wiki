@@ -46,6 +46,33 @@ Répondre :
 Le programme demande la couleur du cheval blanc d'Henri 4,
 puis combien y a-t-il de 7 nains ?
 
+
+# Echauffement Js 3
+
+* Demander l'identifiant puis le mot de passe
+* vérifier que :
+* l'identifiant saisi a plus de 4 caractères
+* l'identifiant contient un @
+* l'identifiant est "lea@gmail.com" et son mot de
+passe "12345"
+Bonus : reprendre l'exercice login/password en acceptant cette fois plusieurs paires mail/mdp et en donnant 4 essais à l'utilisateur.
+
+# Echauffement Js 4
+
+* le programme tire au hasard une opération ( + * - ) et deux chiffres
+* le programme demande le résultat de l'opération à l'utilisateur » ex : "combien font 4 * 7"
+*  affiche si la réponse est juste ou fausse
+
+
+
+
+
+
+
+
+
+
+
 ## Exercice Js 1
 Calculatrice
 
