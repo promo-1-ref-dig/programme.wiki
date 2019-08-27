@@ -63,14 +63,9 @@ Bonus : reprendre l'exercice login/password en acceptant cette fois plusieurs pa
 * le programme demande le résultat de l'opération à l'utilisateur » ex : "combien font 4 * 7"
 *  affiche si la réponse est juste ou fausse
 
+# Echauffement Js 5
 
-
-
-
-
-
-
-
+ Un programme demande de saisir 10 notes ( une par une et de 0 à 20 ) et affiche la moyenne à la fin
 
 
 ## Exercice Js 1
@@ -103,7 +98,7 @@ Comment interagir avec le DOM ?
 ### Refaire la calculatrice avec le DOM et JS
 * Tous les opérateurs fonctionnent. 
 
-## Exercices
+## Entrainez vous à manipuler le DOM
 
 [Manipuler le DOM](https://fr.khanacademy.org/computing/computer-programming/html-css-js/js-and-the-dom/pt/the-dom-document-object-model)
 
