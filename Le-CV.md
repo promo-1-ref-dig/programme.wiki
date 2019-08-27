@@ -10,4 +10,4 @@ Ensuite vous intègrerez cette maquette en essayant de mettre en application tou
 ## Livrables attendus
 Vous déposerez sur votre repository github le code du CV ainsi que la ou les maquettes. Enfin vous rendrez le CV accessible directement depuis le web et fournirez également le lien pour ouvrir directement la page de votre CV.
 
-Il n'y a pas de limite de temps mais je vous conseille vivement de vous y mettre régulièrement et de construire votre CV
+Il n'y a pas de limite de temps mais je vous conseille vivement de vous y mettre régulièrement et de construire votre CV au fur et à mesure de votre avancée dans la formation qu'il soit près pour vos recherches. 
