@@ -98,9 +98,13 @@ Comment interagir avec le DOM ?
 
 [Le DOM et JS](https://stph.scenari-community.org/doc/dom/co/domUL01dom.html)
 
-## Exercice : 
+## Exercice1 : 
 
 ### Refaire la calculatrice avec le DOM et JS
 * Tous les opérateurs fonctionnent. 
+
+## Exercices
+
+[Manipuler le DOM](https://fr.khanacademy.org/computing/computer-programming/html-css-js/js-and-the-dom/pt/the-dom-document-object-model)
 
 # A rendre avant vendredi soir minuit
