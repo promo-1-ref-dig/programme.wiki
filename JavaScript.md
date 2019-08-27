@@ -107,4 +107,4 @@ Comment interagir avec le DOM ?
 
 [Manipuler le DOM](https://fr.khanacademy.org/computing/computer-programming/html-css-js/js-and-the-dom/pt/the-dom-document-object-model)
 
-# A rendre avant vendredi soir minuit
+
